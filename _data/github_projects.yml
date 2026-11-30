@@ -1,14 +1,14 @@
-last_updated: '2026-11-23 16:46:53'
+last_updated: '2026-11-30 17:43:15'
 github_url: https://github.com/rpatrik96
 repos:
 - name: research-agora
   description: 'Research Agora: Claude Code skills, benchmarks & tools for ML researchers
     — paper writing, citation verification, experiment tracking, LaTeX automation'
   url: https://github.com/rpatrik96/research-agora
-  stars: 20
+  stars: 21
   forks: 5
   language: Python
-  updated_at: '2026-11-20'
+  updated_at: '2026-11-29'
   topics:
   - academic-writing
   - benchmarks
@@ -20,6 +20,34 @@ repos:
   - paper-writing
   - research-tools
   - skills
+- name: limpid
+  description: An educational writing coach for academic prose (VS Code + CLI). Scores
+    LaTeX/Markdown against good writing — Orwell, Strunk, the Economist, Gopen & Swan,
+    Pinker — and teaches why a passage fails.
+  url: https://github.com/rpatrik96/limpid
+  stars: 2
+  forks: 1
+  language: TypeScript
+  updated_at: '2026-11-29'
+  topics:
+  - academic-writing
+  - cli
+  - latex
+  - linter
+  - llm
+  - markdown
+  - pre-commit
+  - proofreading
+  - prose
+  - readability
+  - research-tool
+  - scientific-writing
+  - style-checker
+  - typescript
+  - vscode
+  - vscode-extension
+  - writing-assistant
+  - writing-tools
 - name: hallmark
   description: 'HALLMARK: Citation hallucination detection benchmark for ML papers
     — 2,525 entries, 14 hallucination types, 3 difficulty tiers, 10 baselines including
@@ -69,11 +97,3 @@ repos:
   - bibtex-references
   - bibtexparser
   - latex
-- name: CV
-  description: ''
-  url: https://github.com/rpatrik96/CV
-  stars: 0
-  forks: 0
-  language: TeX
-  updated_at: '2026-11-02'
-  topics: []
