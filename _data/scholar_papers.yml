@@ -1,11 +1,11 @@
-last_updated: '2026-11-30 18:08:40'
+last_updated: '2026-12-07 18:15:02'
 papers:
 - title: Causality is Key for Interpretability Claims to Generalise
   authors: Shruti Joshi and Aaron Mueller and David Alexander Klindt and Wieland Brendel
     and Patrik Reizinger and Dhanya Sridhar
   year: 2026
   venue: ICML Position Paper Track
-  citations: 13
+  citations: 15
   url: https://openalex.org/W7130538568
   paper_url: https://arxiv.org/abs/2602.16698
 - title: Out-of-distribution Tests Reveal Compositionality in Chess Transformers
@@ -37,7 +37,7 @@ papers:
     and Martin Jaggi
   year: 2026
   venue: NeurIPS
-  citations: 8
+  citations: 10
   url: https://openalex.org/W7166728111
   paper_url: https://arxiv.org/abs/2606.29983
 - title: 'From Isolation to Entanglement: When Do Interpretability Methods Identify
