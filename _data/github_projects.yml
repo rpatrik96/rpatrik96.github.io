@@ -1,34 +1,15 @@
-last_updated: '2026-11-30 17:43:15'
+last_updated: '2026-12-07 17:50:29'
 github_url: https://github.com/rpatrik96
 repos:
-- name: research-agora
-  description: 'Research Agora: Claude Code skills, benchmarks & tools for ML researchers
-    — paper writing, citation verification, experiment tracking, LaTeX automation'
-  url: https://github.com/rpatrik96/research-agora
-  stars: 21
-  forks: 5
-  language: Python
-  updated_at: '2026-11-29'
-  topics:
-  - academic-writing
-  - benchmarks
-  - citation-verification
-  - claude-code
-  - latex
-  - machine-learning
-  - ml-research
-  - paper-writing
-  - research-tools
-  - skills
 - name: limpid
   description: An educational writing coach for academic prose (VS Code + CLI). Scores
     LaTeX/Markdown against good writing — Orwell, Strunk, the Economist, Gopen & Swan,
     Pinker — and teaches why a passage fails.
   url: https://github.com/rpatrik96/limpid
-  stars: 2
+  stars: 3
   forks: 1
   language: TypeScript
-  updated_at: '2026-11-29'
+  updated_at: '2026-12-03'
   topics:
   - academic-writing
   - cli
@@ -48,6 +29,38 @@ repos:
   - vscode-extension
   - writing-assistant
   - writing-tools
+- name: bibtexupdater
+  description: 'Tools for managing BibTeX bibliographies: automatically update preprints
+    to published versions and filter to only cited references.'
+  url: https://github.com/rpatrik96/bibtexupdater
+  stars: 123
+  forks: 8
+  language: Python
+  updated_at: '2026-12-02'
+  topics:
+  - bibtex
+  - bibtex-references
+  - bibtexparser
+  - latex
+- name: research-agora
+  description: 'Research Agora: Claude Code skills, benchmarks & tools for ML researchers
+    — paper writing, citation verification, experiment tracking, LaTeX automation'
+  url: https://github.com/rpatrik96/research-agora
+  stars: 21
+  forks: 5
+  language: Python
+  updated_at: '2026-11-29'
+  topics:
+  - academic-writing
+  - benchmarks
+  - citation-verification
+  - claude-code
+  - latex
+  - machine-learning
+  - ml-research
+  - paper-writing
+  - research-tools
+  - skills
 - name: hallmark
   description: 'HALLMARK: Citation hallucination detection benchmark for ML papers
     — 2,525 entries, 14 hallucination types, 3 difficulty tiers, 10 baselines including
@@ -84,16 +97,3 @@ repos:
   language: TypeScript
   updated_at: '2026-11-08'
   topics: []
-- name: bibtexupdater
-  description: 'Tools for managing BibTeX bibliographies: automatically update preprints
-    to published versions and filter to only cited references.'
-  url: https://github.com/rpatrik96/bibtexupdater
-  stars: 122
-  forks: 8
-  language: Python
-  updated_at: '2026-11-08'
-  topics:
-  - bibtex
-  - bibtex-references
-  - bibtexparser
-  - latex
